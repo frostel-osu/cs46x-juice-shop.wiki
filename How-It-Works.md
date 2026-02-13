@@ -1,3 +1,3 @@
-# How It Works
+## How It Works
 
 TBD
