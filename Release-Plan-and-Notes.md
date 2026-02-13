@@ -1,3 +1,3 @@
-# Release Plan and Notes
+## Release Plan and Notes
 
 TBD
