@@ -1,3 +1,3 @@
-# Decision Log
+## Decision Log
 
 TBD
