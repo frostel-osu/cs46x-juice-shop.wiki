@@ -6,4 +6,4 @@ This project is a survey of the top 10 security risks endemic to web apps. It in
 
 ### Goals
 
-The goals are to learn about the aforementioned security risks and how to mitigate them and to communicate them to others. The latter will take the form of clear written instructions for reproducing the attacks. There will also be a live demo with the vulnerable web app and a hardened version.
+The goals are to learn about the aforementioned security risks and how to mitigate them and to communicate them to others. The latter will take the form of clear written instructions for reproducing the attacks as well as a live demo with the vulnerable web app and a hardened version.
