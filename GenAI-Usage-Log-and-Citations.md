@@ -1,3 +1,3 @@
-# GenAI Usage Log and Citations
+## GenAI Usage Log and Citations
 
 TBD
