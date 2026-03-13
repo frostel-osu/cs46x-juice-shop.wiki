@@ -12,6 +12,10 @@ This section corresponds to the Broken Access Control section of the How It Work
 
 #### 1.2. Solution
 
+![git diff master hardened frontend/src/app/app.routing.ts](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-admin-section.png)
+
+Figure 1.2-1. ...
+
 ...
 
 ### 2. Login Admin
@@ -24,6 +28,10 @@ This section corresponds to the Injection section of the How It Works page.
 
 #### 2.2. Solution
 
+![git diff master hardened routes/login.ts](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-login-admin.png)
+
+Figure 2.2-1. ...
+
 ...
 
 ### 3. Password Strength
@@ -34,6 +42,10 @@ This section corresponds to the Authentication Failures section of the How It Wo
 
 ...
 
-#### 3.3. Solution
+#### 3.2. Solution
+
+![git diff master hardened data/static/users.yml](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-password-strength.png)
+
+Figure 3.2-1. ...
 
 ...
