@@ -13,4 +13,4 @@ I began working on this project in week 5 of the second 10-week term in a three-
 
 ### Next Steps
 
-The aforementioned limitations became clear too late to find a different app and start over. It's not clear what the deliverables are for next term, but if possible, it may be best to start by identifying a better app to work with.
+The aforementioned limitations became clear too late to start over. It's not clear what the deliverables are for next term, but if possible, it may be best to start by identifying a better app to work with.
