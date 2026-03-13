@@ -4,7 +4,7 @@
 
 The OWASP Juice Shop has two primary limitations for this project:
 
-1. Port 3000 is hardcoded in about 100 different places. This means running the vulnerable and hardened versions side by side requires containerization (e.g., Docker), which is a pain to set up.
+1. Port 3000 is hardcoded in ~100 different places. This means running the vulnerable and hardened versions side by side requires containerization (e.g., Docker), which is a pain to set up.
 2. While some challenges do have additional "coding" challenges, these only cover identifying the offending code and the best fixes; the app isn't set up in a way that supports actually implementing the fixes. This is evident in the case of the Password Strength challenge.
 
 ### Reflection
