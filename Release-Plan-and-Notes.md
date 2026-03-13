@@ -1,3 +1,3 @@
 ## Release Plan and Notes
 
-TBD
+This is an independent research project.
