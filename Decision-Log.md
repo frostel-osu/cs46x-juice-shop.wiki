@@ -1,3 +1,5 @@
+## Decision Log
+
 | Date | Owner | Question | Options | Decision | Why | Consequences |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-02-06 | [@frostel-osu](https://github.com/frostel-osu) | What vulnerable web app should I use? | [OWASP Vulnerable Web Applications Directory](https://owasp.org/www-project-vulnerable-web-applications-directory/) | [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) | It's built with technologies I'm familiar with, and it's purpose made as a learning tool. | I'll save time not having to build my own or learn new technologies. |
