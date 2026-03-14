@@ -23,6 +23,10 @@ Result:
 
 If you're logged in as the administrator, you'll be routed to the admin section. If not, you'll receive a 403 error.
 
+Explanation:
+
+By poking around the site, you may be able to find clues about the tech stack. From there, you can make educated guesses as to where things like an admin section might be hiding. If this were a WordPress site, `/wp-admin` would be a good guess.
+
 #### 1.2. Solution
 
 ![git diff master hardened frontend/src/app/app.routing.ts](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-admin-section.png)
@@ -58,6 +62,10 @@ Steps:
 Result:
 
 You'll be logged in as the administrator and routed to the home page.
+
+Explanation:
+
+By entering bad input (e.g., `'`), you can attempt to break the underlying code. In this case, checking the Network tab of the Developer Tools after a failed login attempt actually reveals the syntax of the SQL query.
 
 #### 2.2. Solution
 
@@ -95,6 +103,10 @@ Result:
 
 You'll be logged in as the administrator and routed to the home page.
 
+Explanation:
+
+It's often unnecessary to do a full brute force attack to hack someone's account. People tend to choose very poor passwords (e.g., `123456`, `admin`, or `password`). In some cases, you can literally just go down [a list](https://nordpass.com/most-common-passwords-list/).
+
 #### 3.2. Solution
 
 ![git diff master hardened data/static/users.yml](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-password-strength.png)
@@ -103,7 +115,7 @@ Figure 3.2-1. Fix implemented for Password Strength challenge
 
 Fix:
 
-Change the administrator's password to a stronger [passphrase](https://xkcd.com/936/).
+Change the administrator's password to a stronger [passphrase](https://xkcd.com/936/) (and enforce better standards).
 
 New Result:
 
