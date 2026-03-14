@@ -31,6 +31,4 @@ npm start
 ```
 2. Navigate to `localhost:3000`.
 
-### Notes
-
-1. Both versions will try to run on port 3000. You will not be able to run them simultaneously without Docker or similar. This is a limitation of the original OWASP Juice Shop.
+Note: Both versions will try to run on port 3000. This means you won't be able to run them simultaneously without Docker or similar.
