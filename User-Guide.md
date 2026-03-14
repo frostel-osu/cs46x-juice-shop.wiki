@@ -2,6 +2,8 @@
 
 This page provides examples of the security risks described on the How It Works page. They're based on official [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) challenges.
 
+Note: The following instructions assume you have the app open in your web browser. For instructions on how to set it up, see the Developer Setup and Project Conventions page.
+
 ### 1. Admin Section
 
 This section corresponds to the Broken Access Control section of the How It Works page.
