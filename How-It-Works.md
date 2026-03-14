@@ -8,11 +8,11 @@ This section corresponds to the Password Strength section of the User Guide page
 
 #### 1.1. Risk
 
-...
+Hackers have come up with many creative ways to steal credentials, but they're often unnecessary: users make it easy by using passwords that are easy to crack and easier to guess, reusing passwords, and not using MFA when it's available.
 
 #### 1.2. Mitigation
 
-...
+The current recommendation focuses on length and avoiding common patterns (at least 8 characters with MFA and at least 15 characters without). For users, passphrases and password managers can make this easier. For developers, MFA, throttling, and reauthentication can supplement a strong password policy.
 
 ### 2. Broken Access Control
 
@@ -20,11 +20,11 @@ This section corresponds to the Admin Section section of the User Guide page. It
 
 #### 2.1. Risk
 
-...
+When access control is inadequate or poorly implemented, users may be able to do things they shouldn't (e.g., access other users' data or admin tools).
 
 #### 2.2. Mitigation
 
-...
+Attribute-based access control (as opposed to role-based access control) is one solution. In addition to role, access can be restricted based on time, device, location, etc. (e.g., the administrator using a company computer at corporate headquarters during office hours).
 
 ### 3. Injection
 
@@ -32,8 +32,8 @@ This section corresponds to the Login Admin section of the User Guide page. It's
 
 #### 3.1. Risk
 
-...
+Using string concatenation or interpolation to construct SQL queries from user input can allow bad actors to hijack your DBMS.
 
 #### 3.3. Mitigation
 
-...
+Most libraries and frameworks support prepared statements, or parameterization, which causes user input to be read as plain text even if it's valid SQL. Other options include stored procedures and allow lists. Sanitization is not recommended because it's fragile and database specific.
