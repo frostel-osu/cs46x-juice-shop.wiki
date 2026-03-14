@@ -57,7 +57,7 @@ Steps:
 
 Result:
 
-You will be logged in as the administrator and routed to the home page.
+You'll be logged in as the administrator and routed to the home page.
 
 #### 2.2. Solution
 
@@ -71,7 +71,7 @@ Use [bind parameters](https://sequelize.org/docs/v6/core-concepts/raw-queries/#b
 
 New Result:
 
-You will receive an error message.
+You'll receive an error message.
 
 ### 3. Password Strength
 
@@ -93,7 +93,7 @@ Steps:
 
 Result:
 
-You will be logged in as the administrator and routed to the home page.
+You'll be logged in as the administrator and routed to the home page.
 
 #### 3.2. Solution
 
@@ -107,4 +107,4 @@ Change the administrator's password to a stronger [passphrase](https://xkcd.com/
 
 New Result:
 
-You will receive an error message.
+You'll receive an error message.
