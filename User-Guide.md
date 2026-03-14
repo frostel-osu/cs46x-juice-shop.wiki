@@ -115,7 +115,7 @@ Figure 3.2-1. Fix implemented for Password Strength challenge
 
 Fix:
 
-Change the administrator's password to a stronger [passphrase](https://xkcd.com/936/) (and enforce better standards).
+Change the administrator's password to a stronger [passphrase](https://xkcd.com/936/) (and enforce a stronger password policy).
 
 New Result:
 
