@@ -120,3 +120,75 @@ Change the administrator's password to a stronger [passphrase](https://xkcd.com/
 New Result:
 
 You'll receive an error message.
+
+### 4. Confidential Document
+
+This section corresponds to the Insecure Design section of the How It Works page.
+
+#### 4.1. Attack
+
+Goal:
+
+TBD
+
+Steps:
+
+1. TBD
+
+Result:
+
+TBD
+
+Explanation:
+
+TBD
+
+#### 4.2. Solution
+
+![git diff master hardened server.ts](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-confidential-document.png)
+
+Figure 4.2-1. Fix implemented for Confidential Document challenge
+
+Fix:
+
+TBD
+
+New Result:
+
+TBD
+
+### 5. Outdated Allowlist
+
+This section corresponds to the Security Misconfiguration section of the How It Works page.
+
+#### 5.1. Attack
+
+Goal:
+
+TBD
+
+Steps:
+
+1. TBD
+
+Result:
+
+TBD
+
+Explanation:
+
+TBD
+
+#### 5.2. Solution
+
+![git diff master hardened lib/insecurity.ts](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-outdated-allowlist.png)
+
+Figure 5.2-1. Fix implemented for Outdated Allowlist challenge
+
+Fix:
+
+TBD
+
+New Result:
+
+TBD
