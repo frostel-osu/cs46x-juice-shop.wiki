@@ -41,11 +41,47 @@ New Result:
 
 You'll be routed to the home page regardless of whether you're logged in as the administrator or not.
 
-### 2. Login Admin
+### 2. Confidential Document (New)
+
+This section corresponds to the Insecure Design section of the How It Works page.
+
+#### 2.1. Attack
+
+Goal:
+
+TBD
+
+Steps:
+
+1. TBD
+
+Result:
+
+TBD
+
+Explanation:
+
+TBD
+
+#### 2.2. Solution
+
+![git diff master hardened server.ts](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-confidential-document.png)
+
+Figure 2.2-1. Fix implemented for Confidential Document challenge
+
+Fix:
+
+TBD
+
+New Result:
+
+TBD
+
+### 3. Login Admin
 
 This section corresponds to the Injection section of the How It Works page.
 
-#### 2.1. Attack
+#### 3.1. Attack
 
 Goal:
 
@@ -67,11 +103,11 @@ Explanation:
 
 By entering bad input (e.g., `'`), you can attempt to break the underlying code. In this case, checking the Network tab of the Developer Tools after a failed login attempt actually reveals the syntax of the SQL query.
 
-#### 2.2. Solution
+#### 3.2. Solution
 
 ![git diff master hardened routes/login.ts](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-login-admin.png)
 
-Figure 2.2-1. Fix implemented for Login Admin challenge
+Figure 3.2-1. Fix implemented for Login Admin challenge
 
 Fix:
 
@@ -81,49 +117,9 @@ New Result:
 
 You'll receive an error message.
 
-### 3. Password Strength
+### 4. Outdated Allowlist (New)
 
-This section corresponds to the Authentication Failures section of the How It Works page.
-
-#### 3.1. Attack
-
-Goal:
-
-Log in as the administrator without using SQL injection.
-
-Steps:
-
-1. Click the `Account` button.
-2. Click the `Login` button.
-3. Enter `admin@juice-sh.op` in the `Email` field.
-4. Enter `admin123` in the `Password` field.
-5. Click the `Log in` button.
-
-Result:
-
-You'll be logged in as the administrator and routed to the home page.
-
-Explanation:
-
-It's often unnecessary to do a full brute force attack to hack someone's account. People tend to choose very poor passwords (e.g., `123456`, `admin`, or `password`). In some cases, you can literally just go down [a list](https://nordpass.com/most-common-passwords-list/).
-
-#### 3.2. Solution
-
-![git diff master hardened data/static/users.yml](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-password-strength.png)
-
-Figure 3.2-1. Fix implemented for Password Strength challenge
-
-Fix:
-
-Change the administrator's password to a stronger [passphrase](https://xkcd.com/936/) (and enforce a stronger password policy).
-
-New Result:
-
-You'll receive an error message.
-
-### 4. Confidential Document (New)
-
-This section corresponds to the Insecure Design section of the How It Works page.
+This section corresponds to the Security Misconfiguration section of the How It Works page.
 
 #### 4.1. Attack
 
@@ -145,9 +141,9 @@ TBD
 
 #### 4.2. Solution
 
-![git diff master hardened server.ts](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-confidential-document.png)
+![git diff master hardened lib/insecurity.ts](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-outdated-allowlist.png)
 
-Figure 4.2-1. Fix implemented for Confidential Document challenge
+Figure 4.2-1. Fix implemented for Outdated Allowlist challenge
 
 Fix:
 
@@ -157,38 +153,42 @@ New Result:
 
 TBD
 
-### 5. Outdated Allowlist (New)
+### 5. Password Strength
 
-This section corresponds to the Security Misconfiguration section of the How It Works page.
+This section corresponds to the Authentication Failures section of the How It Works page.
 
 #### 5.1. Attack
 
 Goal:
 
-TBD
+Log in as the administrator without using SQL injection.
 
 Steps:
 
-1. TBD
+1. Click the `Account` button.
+2. Click the `Login` button.
+3. Enter `admin@juice-sh.op` in the `Email` field.
+4. Enter `admin123` in the `Password` field.
+5. Click the `Log in` button.
 
 Result:
 
-TBD
+You'll be logged in as the administrator and routed to the home page.
 
 Explanation:
 
-TBD
+It's often unnecessary to do a full brute force attack to hack someone's account. People tend to choose very poor passwords (e.g., `123456`, `admin`, or `password`). In some cases, you can literally just go down [a list](https://nordpass.com/most-common-passwords-list/).
 
 #### 5.2. Solution
 
-![git diff master hardened lib/insecurity.ts](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-outdated-allowlist.png)
+![git diff master hardened data/static/users.yml](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/images/code-fix-password-strength.png)
 
-Figure 5.2-1. Fix implemented for Outdated Allowlist challenge
+Figure 5.2-1. Fix implemented for Password Strength challenge
 
 Fix:
 
-TBD
+Change the administrator's password to a stronger [passphrase](https://xkcd.com/936/) (and enforce a stronger password policy).
 
 New Result:
 
-TBD
+You'll receive an error message.
