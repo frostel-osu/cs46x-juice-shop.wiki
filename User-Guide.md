@@ -121,7 +121,7 @@ New Result:
 
 You'll receive an error message.
 
-### 4. Confidential Document
+### 4. Confidential Document (New)
 
 This section corresponds to the Insecure Design section of the How It Works page.
 
@@ -157,7 +157,7 @@ New Result:
 
 TBD
 
-### 5. Outdated Allowlist
+### 5. Outdated Allowlist (New)
 
 This section corresponds to the Security Misconfiguration section of the How It Works page.
 
