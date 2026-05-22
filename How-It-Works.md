@@ -34,6 +34,30 @@ This section corresponds to the Login Admin section of the User Guide page. It's
 
 Using string concatenation or interpolation to construct SQL queries from user input can allow bad actors to hijack your DBMS.
 
-#### 3.3. Mitigation
+#### 3.2. Mitigation
 
 Most libraries and frameworks support prepared statements, or parameterization, which causes user input to be read as plain text even if it's valid SQL. Other options include stored procedures and allow lists. Sanitization is not recommended because it's fragile and database specific.
+
+### 4. Insecure Design (New)
+
+This section corresponds to the Confidential Document section of the User Guide page. It's based on the OWASP Cheat Sheet for [Secure Product Design](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Product_Design_Cheat_Sheet.html).
+
+#### 4.1. Risk
+
+TBD
+
+#### 4.2. Mitigation
+
+TBD
+
+### 5. Security Misconfiguration (New)
+
+This section corresponds to the Outdated Allowlist section of the User Guide page. It's based on the OWASP Cheat Sheet for [Unvalidated Redirects and Forwards](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html).
+
+#### 5.1. Risk
+
+TBD
+
+#### 5.2. Mitigation
+
+TBD
