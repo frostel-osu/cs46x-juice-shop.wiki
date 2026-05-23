@@ -44,11 +44,11 @@ This section corresponds to the Confidential Document section of the User Guide 
 
 #### 4.1. Risk
 
-TBD
+When software isn't designed from the ground up to follow security best practices (or it's designed to openly flout them), it becomes much harder to secure it after the fact.
 
 #### 4.2. Mitigation
 
-TBD
+In this case, exposing the underlying file system to serve static files violates the principle of least privilege and needlessly increases the attack surface. Removing the `/ftp` routes and serving `legal.md` with `express.static()` patches this hole, but there's doubtless a hundred more.
 
 ### 5. Security Misconfiguration (New)
 
