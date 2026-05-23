@@ -126,19 +126,21 @@ This section corresponds to the Security Misconfiguration section of the How It 
 
 Goal:
 
-TBD
+Follow a redirect URL you're not supposed to.
 
 Steps:
 
-1. TBD
+1. Navigate to `/redirect?to=https://blockchain.info/address/1AbKfgvw9psQ41NbLi8kufDQTezwG8DRZm`.
 
 Result:
 
-TBD
+You'll be redirected to a Bitcoin wallet.
 
 Explanation:
 
-TBD
+While logged in as the administrator, you may decide to finish his shopping for him. Under `Other payment options`, you may notice that the `Merchandise` links have the format `/redirect?to=`. Does any URL work?
+
+If not, maybe you can find some clues in `main.js` (under the Sources tab of the Developer Tools). In fact, there's three redirect URLs you won't find anywhere in the app. Maybe one of those still works.
 
 #### 4.2. Solution
 
@@ -148,11 +150,11 @@ Figure 4.2-1. Fix implemented for Outdated Allowlist challenge
 
 Fix:
 
-TBD
+Update the allow list, and keep it up to date.
 
 New Result:
 
-TBD
+You'll receive an error message.
 
 ### 5. Password Strength
 
