@@ -49,19 +49,20 @@ This section corresponds to the Insecure Design section of the How It Works page
 
 Goal:
 
-TBD
+Find and access a confidential document.
 
 Steps:
 
-1. TBD
+1. Navigate to `/ftp`.
+2. Click the `acquisitions.md` link.
 
 Result:
 
-TBD
+You'll learn the Juice Shop's plans for some hostile takeovers.
 
 Explanation:
 
-TBD
+Poke around a bit more, and you may notice that static files (e.g., `legal.md`) are served from an `/ftp` path. Recall that "FTP" stands for File Transfer Protocol, and you may wonder if the developers were really that careless.
 
 #### 2.2. Solution
 
@@ -71,11 +72,11 @@ Figure 2.2-1. Fix implemented for Confidential Document challenge
 
 Fix:
 
-TBD
+Don't expose the underlying file system when serving static assets.
 
 New Result:
 
-TBD
+You'll be routed to the home page.
 
 ### 3. Login Admin
 
