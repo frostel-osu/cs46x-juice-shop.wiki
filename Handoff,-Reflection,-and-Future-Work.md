@@ -9,7 +9,7 @@ The OWASP Juice Shop has two primary limitations in the context of this project:
 
 ### Reflection
 
-I began working on this project in week 5 of the second 10-week term in a three-term sequence, without teammates or the preparation from the previous term. The scope was adjusted to account for this; however, it was still a confusing, stressful experience (compounded by my ongoing struggles with my mental health). I appreciate the flexibility I was afforded, but I regret that I wasn't able to do better work.
+I began working on this project in week 5 of the second 10-week term in a 3-term sequence, without teammates or the preparation from the previous term. The scope was adjusted to account for this; however, it was still a confusing, stressful experience (compounded by my ongoing struggles with my mental health). I appreciate the flexibility I was afforded, but I regret that I wasn't able to do better work.
 
 ### Next Steps
 
