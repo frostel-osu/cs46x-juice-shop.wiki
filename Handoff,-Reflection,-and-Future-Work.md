@@ -2,15 +2,18 @@
 
 ### Limitations
 
-The OWASP Juice Shop has two primary limitations in the context of this project:
+The OWASP Juice Shop has three main limitations in the context of this project:
 
 1. Port 3000 is hardcoded in ~100 files. This means running the vulnerable and hardened versions side by side requires containerization (e.g., Docker), which is difficult to set up.
 2. While some challenges do have additional "coding" challenges, these only cover identifying the offending code and the best fixes; the app isn't intended to support actually implementing the fixes. This is evident in the case of the Password Strength challenge.
+3. The vulnerable version is functionally equivalent to the [public instance](https://demo.owasp-juice.shop/) of the OWASP Juice Shop; however, the hardened version still has over 100 vulnerabilities, so it's not hosted on the public internet.
 
 ### Reflection
 
-I began working on this project in week 5 of the second 10-week term in a 3-term sequence, without teammates or the preparation from the previous term. The scope was adjusted to account for this; however, it was still a confusing, stressful experience (compounded by my ongoing struggles with my mental health). I appreciate the flexibility I was afforded, but I regret that I wasn't able to do better work.
+I began working on this project in week 5 of the 2nd 10-week term in a 3-term sequence, without teammates or the preparation from the previous term. The scope was adjusted to account for this; however, it was still a confusing, stressful experience (compounded by the mental health struggles at the time). I appreciate the flexibility I was afforded, but I regret that I wasn't able to do better work.
+
+If I could have started over, I would have been more deliberate in my choice of vulnerable web app. I did consider it, but given how stressful starting over once was, I couldn't justify starting over again with even less time.
 
 ### Next Steps
 
-The aforementioned limitations became clear too late to find a different app and start over. It's not clear what the deliverables are for next term, but if possible, it may be best to start by identifying a better app to work with.
+This project required that I cover 3-5 of the top 10 security risks. By the end of the 2nd term, I had covered 3. By the end of the 3rd term, I had covered 5. If I had had more time, I would have worked on the stretch goal: evaluate how difficult different hashing algorithms are to break.
