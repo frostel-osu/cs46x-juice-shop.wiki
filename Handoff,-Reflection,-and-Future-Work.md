@@ -10,9 +10,11 @@ The OWASP Juice Shop has three main limitations in the context of this project:
 
 ### Reflection
 
-I began working on this project in week 5 of the 2nd 10-week term in a 3-term sequence, without teammates or the preparation from the previous term. The scope was adjusted to account for this; however, it was still a confusing, stressful experience (compounded by the mental health struggles at the time). I appreciate the flexibility I was afforded, but I regret that I wasn't able to do better work.
+I began working on this project in week 5 of the 2nd 10-week term in a 3-term sequence, without teammates or the preparation from the previous term. The scope was adjusted to account for this; however, it was still a confusing, stressful experience (compounded by my mental health struggles at the time). I appreciate the flexibility I was afforded, but I regret that I wasn't able to do better work.
 
 If I could have started over, I would have been more deliberate in my choice of vulnerable web app. I did consider it, but given how stressful starting over once was, I couldn't justify starting over again with even less time.
+
+I withdrew from my previous team because I had unresolved questions about my teammate's use of GenAI, and the instructor and I agreed the breakdown in trust and communication was too great for us to continue working together. My previous project was [Glimmr](https://github.com/frostel-osu/cs46x-glimmr), a concept I had worked on across 3 teams, 4 terms, and 2 years. I plan to continue working on it in my free time.
 
 ### Next Steps
 
