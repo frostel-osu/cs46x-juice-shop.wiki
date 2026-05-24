@@ -48,7 +48,7 @@ When software isn't designed from the ground up to follow security best practice
 
 #### 4.2. Mitigation
 
-In this case, exposing the underlying file system to serve static files violates the principle of least privilege and needlessly increases the attack surface. Removing the `/ftp` routes and serving `legal.md` with `express.static()` patches this hole, but there's doubtless a hundred more.
+In this case, exposing the underlying file system violates the principle of least privilege and needlessly increases the attack surface. Removing the `/ftp` routes and letting `express.static()` serve `legal.md` patches this hole, but there's doubtless a hundred more.
 
 ### 5. Security Misconfiguration (New)
 
@@ -56,8 +56,8 @@ This section corresponds to the Outdated Allowlist section of the User Guide pag
 
 #### 5.1. Risk
 
-TBD
+Even when security features such as allow lists are correctly implemented, they're useless unless they're correctly configured and maintained: an unlocked door neither keeps people out nor shows signs of forced entry.
 
 #### 5.2. Mitigation
 
-TBD
+While there is an allow list in this case (as opposed to a deny list or no validation), to the extent that it's not maintained, all it provides is a false sense of security. Ideally the redirect URL wouldn't be derived from user input at all, and the user would be asked for confirmation before being redirected off site.
