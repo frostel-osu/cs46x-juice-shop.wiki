@@ -2,7 +2,7 @@
 
 ### Videos
 
-[![CS 463 Team Project Demonstration Part 1](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/videos/team-project-demonstration-part-1.png)](https://youtu.be/Z3N6aWHdEeI)
+[![CS 463 Team Project Demonstration Part 1](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/videos/team-project-demonstration-part-1.jpg)](https://youtu.be/Z3N6aWHdEeI)
 
 ### Overview
 
