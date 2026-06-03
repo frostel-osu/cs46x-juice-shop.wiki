@@ -4,6 +4,8 @@
 
 [![CS 463 Team Project Demonstration Part 1](https://raw.githubusercontent.com/frostel-osu/cs46x-juice-shop/refs/heads/hardened/wiki/videos/team-project-demonstration-part-1.jpg)](https://youtu.be/Z3N6aWHdEeI)
 
+[![CS 463 Team Project Demonstration Part 2](#))](#)
+
 ### Overview
 
 This project is a survey of the top 10 security risks endemic to web apps. It involves setting up a vulnerable web app, testing common attack vectors, and documenting the results. The focus is on risk and mitigation, so it makes sense to use an existing vulnerable web app as a starting point.
