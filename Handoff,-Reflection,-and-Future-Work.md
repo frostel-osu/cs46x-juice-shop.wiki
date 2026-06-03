@@ -18,4 +18,4 @@ I withdrew from my previous team because I had unresolved questions about my tea
 
 ### Next Steps
 
-This project required that I cover 3-5 of the top 10 security risks. By the end of the 2nd term, I had covered 3. By the end of the 3rd term, I had covered 5. If I had had more time, I would have worked on the stretch goal: evaluate how difficult different hashing algorithms are to break.
+If I had had more time, I would have worked on the stretch goal: evaluate how difficult different hashing algorithms are to break.
