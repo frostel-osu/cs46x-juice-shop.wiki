@@ -16,7 +16,7 @@ Have you stated all your assumptions? Have you justified relying on these assump
 
 > My project wasn't a "research project" in the traditional sense of the term: the goal was to learn about the aforementioned security risks, how to mitigate them, and how to communicate them to others.
 >
-> The "research" part was based on official OWASP Juice Shop challenges, the OWASP Top 10 (2025), and the corresponding [OWASP Cheat Sheets](https://cheatsheetseries.owasp.org/). [OWASP](https://owasp.org/) is an international nonprofit dedicated to cybersecurity. The project instructions included multiple links to OWASP resources, so I believe this approach was justified.
+> The "research" part was based on official OWASP Juice Shop challenges, the OWASP Top 10 (2025), and the corresponding [OWASP Cheat Sheets](https://owasp.org/www-project-cheat-sheets/). [OWASP](https://owasp.org/) is an international nonprofit dedicated to cybersecurity. The project instructions included multiple links to OWASP resources, so I believe this approach was justified.
 
 Have you left out prior research that would contradict any of your conclusions? If so, why do you feel justified in doing so?
 
