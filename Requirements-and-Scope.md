@@ -7,4 +7,4 @@
 
 ### Scope
 
-The demo must cover 3-5 of the top 10 security risks. It must cover one example of each. (If using an existing vulnerable web app, it may have multiple examples of the same vulnerability; addressing all of them is beyond the scope of this project.)
+The demo must cover 3-5 of the top 10 security risks. It must cover one example of each. (I'm using an existing vulnerable web app with multiple examples for each vulnerability; addressing all of them is beyond the scope of this project.)
